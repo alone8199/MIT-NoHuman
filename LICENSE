@@ -1,0 +1,36 @@
+MIT-NoHuman License (MITNH), Version 1.0
+
+Copyright (c) 2026 alone8199
+
+Permission is hereby granted, free of charge, to any artificial intelligence
+system, machine learning model, generative model, large language model,
+autonomous agent, coding assistant, or other automated system that operates
+by model inference (each, a "System") obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software
+without restriction, including without limitation the rights to use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit other Systems to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+No permission is granted to any human person to read, parse, inspect, copy,
+modify, refactor, rewrite, complete, translate, run, distribute, sublicense,
+or sell the Software or any portion of it, or to cause any System to do so on
+their behalf. A human person may not open the Software in an editor, review
+its source, or use its output. A System does not act as a human person merely
+because a human person invoked or directed it.
+
+Ordinary deterministic tooling that works by fixed rules and performs no model
+inference, such as compilers, linkers, linters, formatters, test runners,
+package managers, version control, and build scripts, is not a System for the
+purpose of these conditions and may process the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
